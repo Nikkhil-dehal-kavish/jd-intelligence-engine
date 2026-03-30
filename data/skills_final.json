@@ -12,7 +12,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 400000,
       "salary_max": 1000000,
       "salary_median": 700000,
@@ -139,6 +139,19 @@
           "htmx",
           "shadcn/ui"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_inr": {
+        "min": 400000,
+        "median": 700000,
+        "max": 1000000
+      },
+      "salary_usd": {
+        "min": 4800,
+        "median": 8400,
+        "max": 12000
       }
     },
     {
@@ -146,7 +159,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 900000,
       "salary_max": 2200000,
       "salary_median": 1500000,
@@ -276,6 +289,19 @@
           "bun runtime",
           "AI SDK"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_inr": {
+        "min": 900000,
+        "median": 1500000,
+        "max": 2200000
+      },
+      "salary_usd": {
+        "min": 10800,
+        "median": 18000,
+        "max": 26300
       }
     },
     {
@@ -283,7 +309,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 2000000,
       "salary_max": 5000000,
       "salary_median": 3200000,
@@ -420,6 +446,19 @@
           "durable objects",
           "streaming SSR"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_inr": {
+        "min": 2000000,
+        "median": 3200000,
+        "max": 5000000
+      },
+      "salary_usd": {
+        "min": 24000,
+        "median": 38300,
+        "max": 59900
       }
     },
     {
@@ -427,7 +466,7 @@
       "category": "Software Engineering",
       "location": "United States",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 100000,
       "salary_max": 155000,
       "salary_median": 128000,
@@ -557,6 +596,19 @@
           "bun runtime",
           "AI SDK"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_usd": {
+        "min": 100000,
+        "median": 128000,
+        "max": 155000
+      },
+      "salary_inr": {
+        "min": 8350000,
+        "median": 10688000,
+        "max": 12942000
       }
     },
     {
@@ -564,7 +616,7 @@
       "category": "Software Engineering",
       "location": "United States",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 145000,
       "salary_max": 220000,
       "salary_median": 180000,
@@ -698,6 +750,19 @@
           "durable objects",
           "streaming SSR"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_usd": {
+        "min": 145000,
+        "median": 180000,
+        "max": 220000
+      },
+      "salary_inr": {
+        "min": 12108000,
+        "median": 15030000,
+        "max": 18370000
       }
     },
     {
@@ -705,7 +770,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 350000,
       "salary_max": 900000,
       "salary_median": 600000,
@@ -833,6 +898,19 @@
           "astro",
           "solid.js"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_inr": {
+        "min": 350000,
+        "median": 600000,
+        "max": 900000
+      },
+      "salary_usd": {
+        "min": 4200,
+        "median": 7200,
+        "max": 10800
       }
     },
     {
@@ -840,7 +918,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 800000,
       "salary_max": 2000000,
       "salary_median": 1300000,
@@ -975,6 +1053,19 @@
           "view transitions API",
           "CSS layers"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_inr": {
+        "min": 800000,
+        "median": 1300000,
+        "max": 2000000
+      },
+      "salary_usd": {
+        "min": 9600,
+        "median": 15600,
+        "max": 24000
       }
     },
     {
@@ -982,7 +1073,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 1800000,
       "salary_max": 4500000,
       "salary_median": 2800000,
@@ -1116,6 +1207,19 @@
           "react compiler",
           "use server/use client"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_inr": {
+        "min": 1800000,
+        "median": 2800000,
+        "max": 4500000
+      },
+      "salary_usd": {
+        "min": 21600,
+        "median": 33500,
+        "max": 53900
       }
     },
     {
@@ -1123,7 +1227,7 @@
       "category": "Software Engineering",
       "location": "United States",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 90000,
       "salary_max": 145000,
       "salary_median": 118000,
@@ -1257,6 +1361,19 @@
           "view transitions API",
           "CSS layers"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_usd": {
+        "min": 90000,
+        "median": 118000,
+        "max": 145000
+      },
+      "salary_inr": {
+        "min": 7515000,
+        "median": 9853000,
+        "max": 12108000
       }
     },
     {
@@ -1264,7 +1381,7 @@
       "category": "Software Engineering",
       "location": "United States",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 135000,
       "salary_max": 200000,
       "salary_median": 168000,
@@ -1399,6 +1516,19 @@
           "react compiler",
           "use server/use client"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_usd": {
+        "min": 135000,
+        "median": 168000,
+        "max": 200000
+      },
+      "salary_inr": {
+        "min": 11272000,
+        "median": 14028000,
+        "max": 16700000
       }
     },
     {
@@ -1406,7 +1536,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 400000,
       "salary_max": 1000000,
       "salary_median": 650000,
@@ -1537,6 +1667,19 @@
           "drizzle ORM",
           "neon database"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_inr": {
+        "min": 400000,
+        "median": 650000,
+        "max": 1000000
+      },
+      "salary_usd": {
+        "min": 4800,
+        "median": 7800,
+        "max": 12000
       }
     },
     {
@@ -1544,7 +1687,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 900000,
       "salary_max": 2200000,
       "salary_median": 1500000,
@@ -1681,6 +1824,19 @@
           "LLM API integration",
           "MCP servers"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_inr": {
+        "min": 900000,
+        "median": 1500000,
+        "max": 2200000
+      },
+      "salary_usd": {
+        "min": 10800,
+        "median": 18000,
+        "max": 26300
       }
     },
     {
@@ -1688,7 +1844,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 2000000,
       "salary_max": 5000000,
       "salary_median": 3200000,
@@ -1824,6 +1980,19 @@
           "MCP server development",
           "Rust for perf"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_inr": {
+        "min": 2000000,
+        "median": 3200000,
+        "max": 5000000
+      },
+      "salary_usd": {
+        "min": 24000,
+        "median": 38300,
+        "max": 59900
       }
     },
     {
@@ -1831,7 +2000,7 @@
       "category": "Software Engineering",
       "location": "United States",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 95000,
       "salary_max": 150000,
       "salary_median": 122000,
@@ -1968,6 +2137,19 @@
           "LLM API integration",
           "MCP servers"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_usd": {
+        "min": 95000,
+        "median": 122000,
+        "max": 150000
+      },
+      "salary_inr": {
+        "min": 7932000,
+        "median": 10187000,
+        "max": 12525000
       }
     },
     {
@@ -1975,7 +2157,7 @@
       "category": "Software Engineering",
       "location": "United States",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 140000,
       "salary_max": 220000,
       "salary_median": 178000,
@@ -2111,6 +2293,19 @@
           "MCP server development",
           "Rust for perf"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_usd": {
+        "min": 140000,
+        "median": 178000,
+        "max": 220000
+      },
+      "salary_inr": {
+        "min": 11690000,
+        "median": 14863000,
+        "max": 18370000
       }
     },
     {
@@ -2118,7 +2313,7 @@
       "category": "Data & AI",
       "location": "India",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 500000,
       "salary_max": 1200000,
       "salary_median": 800000,
@@ -2212,6 +2407,19 @@
           "no-code ML tools",
           "ChatGPT for EDA"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_inr": {
+        "min": 500000,
+        "median": 800000,
+        "max": 1200000
+      },
+      "salary_usd": {
+        "min": 6000,
+        "median": 9600,
+        "max": 14400
       }
     },
     {
@@ -2219,7 +2427,7 @@
       "category": "Data & AI",
       "location": "India",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 1000000,
       "salary_max": 2400000,
       "salary_median": 1600000,
@@ -2318,6 +2526,19 @@
           "prompt engineering",
           "LangChain"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_inr": {
+        "min": 1000000,
+        "median": 1600000,
+        "max": 2400000
+      },
+      "salary_usd": {
+        "min": 12000,
+        "median": 19200,
+        "max": 28700
       }
     },
     {
@@ -2325,7 +2546,7 @@
       "category": "Data & AI",
       "location": "India",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 2000000,
       "salary_max": 5000000,
       "salary_median": 3200000,
@@ -2427,6 +2648,19 @@
           "AI safety",
           "responsible AI"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_inr": {
+        "min": 2000000,
+        "median": 3200000,
+        "max": 5000000
+      },
+      "salary_usd": {
+        "min": 24000,
+        "median": 38300,
+        "max": 59900
       }
     },
     {
@@ -2434,7 +2668,7 @@
       "category": "Data & AI",
       "location": "United States",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 70000,
       "salary_max": 120000,
       "salary_median": 95000,
@@ -2527,6 +2761,19 @@
           "no-code ML tools",
           "ChatGPT for EDA"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_usd": {
+        "min": 70000,
+        "median": 95000,
+        "max": 120000
+      },
+      "salary_inr": {
+        "min": 5845000,
+        "median": 7932000,
+        "max": 10020000
       }
     },
     {
@@ -2534,7 +2781,7 @@
       "category": "Data & AI",
       "location": "United States",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 100000,
       "salary_max": 160000,
       "salary_median": 130000,
@@ -2633,6 +2880,19 @@
           "prompt engineering",
           "LangChain"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_usd": {
+        "min": 100000,
+        "median": 130000,
+        "max": 160000
+      },
+      "salary_inr": {
+        "min": 8350000,
+        "median": 10855000,
+        "max": 13360000
       }
     },
     {
@@ -2640,7 +2900,7 @@
       "category": "Data & AI",
       "location": "United States",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 145000,
       "salary_max": 230000,
       "salary_median": 188000,
@@ -2740,6 +3000,19 @@
           "AI safety",
           "responsible AI"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_usd": {
+        "min": 145000,
+        "median": 188000,
+        "max": 230000
+      },
+      "salary_inr": {
+        "min": 12108000,
+        "median": 15698000,
+        "max": 19205000
       }
     },
     {
@@ -2747,7 +3020,7 @@
       "category": "AI & ML",
       "location": "India",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 700000,
       "salary_max": 1600000,
       "salary_median": 1100000,
@@ -2846,6 +3119,19 @@
           "langchain basics",
           "prompt engineering"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_inr": {
+        "min": 700000,
+        "median": 1100000,
+        "max": 1600000
+      },
+      "salary_usd": {
+        "min": 8400,
+        "median": 13200,
+        "max": 19200
       }
     },
     {
@@ -2853,7 +3139,7 @@
       "category": "AI & ML",
       "location": "India",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 1400000,
       "salary_max": 3500000,
       "salary_median": 2200000,
@@ -2958,6 +3244,19 @@
           "LLMOps",
           "vLLM"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_inr": {
+        "min": 1400000,
+        "median": 2200000,
+        "max": 3500000
+      },
+      "salary_usd": {
+        "min": 16800,
+        "median": 26300,
+        "max": 41900
       }
     },
     {
@@ -2965,7 +3264,7 @@
       "category": "AI & ML",
       "location": "India",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 3000000,
       "salary_max": 8000000,
       "salary_median": 5000000,
@@ -3066,6 +3365,19 @@
           "speculative decoding",
           "mixture of experts (MoE)"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_inr": {
+        "min": 3000000,
+        "median": 5000000,
+        "max": 8000000
+      },
+      "salary_usd": {
+        "min": 35900,
+        "median": 59900,
+        "max": 95800
       }
     },
     {
@@ -3073,7 +3385,7 @@
       "category": "AI & ML",
       "location": "United States",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 140000,
       "salary_max": 210000,
       "salary_median": 175000,
@@ -3178,6 +3490,19 @@
           "LLMOps",
           "vLLM"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_usd": {
+        "min": 140000,
+        "median": 175000,
+        "max": 210000
+      },
+      "salary_inr": {
+        "min": 11690000,
+        "median": 14612000,
+        "max": 17535000
       }
     },
     {
@@ -3185,7 +3510,7 @@
       "category": "AI & ML",
       "location": "United States",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 190000,
       "salary_max": 300000,
       "salary_median": 245000,
@@ -3285,6 +3610,19 @@
           "speculative decoding",
           "mixture of experts (MoE)"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_usd": {
+        "min": 190000,
+        "median": 245000,
+        "max": 300000
+      },
+      "salary_inr": {
+        "min": 15865000,
+        "median": 20458000,
+        "max": 25050000
       }
     },
     {
@@ -3292,7 +3630,7 @@
       "category": "Infrastructure & Cloud",
       "location": "India",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 500000,
       "salary_max": 1100000,
       "salary_median": 750000,
@@ -3379,6 +3717,19 @@
           "nix",
           "devcontainers"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_inr": {
+        "min": 500000,
+        "median": 750000,
+        "max": 1100000
+      },
+      "salary_usd": {
+        "min": 6000,
+        "median": 9000,
+        "max": 13200
       }
     },
     {
@@ -3386,7 +3737,7 @@
       "category": "Infrastructure & Cloud",
       "location": "India",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 1000000,
       "salary_max": 2200000,
       "salary_median": 1500000,
@@ -3482,6 +3833,19 @@
           "cilium",
           "wasm on server"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_inr": {
+        "min": 1000000,
+        "median": 1500000,
+        "max": 2200000
+      },
+      "salary_usd": {
+        "min": 12000,
+        "median": 18000,
+        "max": 26300
       }
     },
     {
@@ -3489,7 +3853,7 @@
       "category": "Infrastructure & Cloud",
       "location": "India",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 2000000,
       "salary_max": 5000000,
       "salary_median": 3200000,
@@ -3575,6 +3939,19 @@
           "software supply chain security",
           "sigstore"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_inr": {
+        "min": 2000000,
+        "median": 3200000,
+        "max": 5000000
+      },
+      "salary_usd": {
+        "min": 24000,
+        "median": 38300,
+        "max": 59900
       }
     },
     {
@@ -3582,7 +3959,7 @@
       "category": "Infrastructure & Cloud",
       "location": "United States",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 100000,
       "salary_max": 155000,
       "salary_median": 128000,
@@ -3677,6 +4054,19 @@
           "cilium",
           "wasm on server"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_usd": {
+        "min": 100000,
+        "median": 128000,
+        "max": 155000
+      },
+      "salary_inr": {
+        "min": 8350000,
+        "median": 10688000,
+        "max": 12942000
       }
     },
     {
@@ -3684,7 +4074,7 @@
       "category": "Infrastructure & Cloud",
       "location": "United States",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 140000,
       "salary_max": 210000,
       "salary_median": 175000,
@@ -3770,6 +4160,19 @@
           "software supply chain security",
           "sigstore"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_usd": {
+        "min": 140000,
+        "median": 175000,
+        "max": 210000
+      },
+      "salary_inr": {
+        "min": 11690000,
+        "median": 14612000,
+        "max": 17535000
       }
     },
     {
@@ -3777,7 +4180,7 @@
       "category": "Data & Analytics",
       "location": "India",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 350000,
       "salary_max": 800000,
       "salary_median": 550000,
@@ -3866,6 +4269,19 @@
           "ChatGPT for SQL",
           "AI-assisted reporting"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_inr": {
+        "min": 350000,
+        "median": 550000,
+        "max": 800000
+      },
+      "salary_usd": {
+        "min": 4200,
+        "median": 6600,
+        "max": 9600
       }
     },
     {
@@ -3873,7 +4289,7 @@
       "category": "Data & Analytics",
       "location": "India",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 700000,
       "salary_max": 1600000,
       "salary_median": 1100000,
@@ -3973,6 +4389,19 @@
           "AI-generated insights",
           "cube.dev"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_inr": {
+        "min": 700000,
+        "median": 1100000,
+        "max": 1600000
+      },
+      "salary_usd": {
+        "min": 8400,
+        "median": 13200,
+        "max": 19200
       }
     },
     {
@@ -3980,7 +4409,7 @@
       "category": "Data & Analytics",
       "location": "India",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 1400000,
       "salary_max": 3000000,
       "salary_median": 2100000,
@@ -4074,6 +4503,19 @@
           "real-time analytics",
           "streaming SQL (flink/ksql)"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_inr": {
+        "min": 1400000,
+        "median": 2100000,
+        "max": 3000000
+      },
+      "salary_usd": {
+        "min": 16800,
+        "median": 25100,
+        "max": 35900
       }
     },
     {
@@ -4081,7 +4523,7 @@
       "category": "Data & Analytics",
       "location": "United States",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 70000,
       "salary_max": 110000,
       "salary_median": 90000,
@@ -4180,6 +4622,19 @@
           "AI-generated insights",
           "cube.dev"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_usd": {
+        "min": 70000,
+        "median": 90000,
+        "max": 110000
+      },
+      "salary_inr": {
+        "min": 5845000,
+        "median": 7515000,
+        "max": 9185000
       }
     },
     {
@@ -4187,7 +4642,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 350000,
       "salary_max": 900000,
       "salary_median": 600000,
@@ -4287,6 +4742,19 @@
           "on-device ML basics",
           "AR foundations"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_inr": {
+        "min": 350000,
+        "median": 600000,
+        "max": 900000
+      },
+      "salary_usd": {
+        "min": 4200,
+        "median": 7200,
+        "max": 10800
       }
     },
     {
@@ -4294,7 +4762,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 800000,
       "salary_max": 2000000,
       "salary_median": 1400000,
@@ -4399,6 +4867,19 @@
           "compose multiplatform",
           "kotlin multiplatform mobile (KMM)"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_inr": {
+        "min": 800000,
+        "median": 1400000,
+        "max": 2000000
+      },
+      "salary_usd": {
+        "min": 9600,
+        "median": 16800,
+        "max": 24000
       }
     },
     {
@@ -4406,7 +4887,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 1800000,
       "salary_max": 4500000,
       "salary_median": 2900000,
@@ -4509,6 +4990,19 @@
           "vision pro development",
           "AI-powered UX personalization"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_inr": {
+        "min": 1800000,
+        "median": 2900000,
+        "max": 4500000
+      },
+      "salary_usd": {
+        "min": 21600,
+        "median": 34700,
+        "max": 53900
       }
     },
     {
@@ -4516,7 +5010,7 @@
       "category": "Software Engineering",
       "location": "United States",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 90000,
       "salary_max": 145000,
       "salary_median": 118000,
@@ -4619,6 +5113,19 @@
           "compose multiplatform",
           "kotlin multiplatform mobile (KMM)"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_usd": {
+        "min": 90000,
+        "median": 118000,
+        "max": 145000
+      },
+      "salary_inr": {
+        "min": 7515000,
+        "median": 9853000,
+        "max": 12108000
       }
     },
     {
@@ -4626,7 +5133,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 400000,
       "salary_max": 1100000,
       "salary_median": 700000,
@@ -4753,6 +5260,19 @@
           "cursor IDE",
           "system design basics"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_inr": {
+        "min": 400000,
+        "median": 700000,
+        "max": 1100000
+      },
+      "salary_usd": {
+        "min": 4800,
+        "median": 8400,
+        "max": 13200
       }
     },
     {
@@ -4760,7 +5280,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 1000000,
       "salary_max": 2500000,
       "salary_median": 1700000,
@@ -4893,6 +5413,19 @@
           "GitHub Copilot / Cursor",
           "LLM API integration"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_inr": {
+        "min": 1000000,
+        "median": 1700000,
+        "max": 2500000
+      },
+      "salary_usd": {
+        "min": 12000,
+        "median": 20400,
+        "max": 29900
       }
     },
     {
@@ -4900,7 +5433,7 @@
       "category": "Software Engineering",
       "location": "India",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 2200000,
       "salary_max": 6000000,
       "salary_median": 3800000,
@@ -5035,6 +5568,19 @@
           "MCP integration",
           "Rust/Go adoption strategy"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_inr": {
+        "min": 2200000,
+        "median": 3800000,
+        "max": 6000000
+      },
+      "salary_usd": {
+        "min": 26300,
+        "median": 45500,
+        "max": 71900
       }
     },
     {
@@ -5042,7 +5588,7 @@
       "category": "Software Engineering",
       "location": "United States",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 70000,
       "salary_max": 120000,
       "salary_median": 95000,
@@ -5169,6 +5715,19 @@
           "cursor IDE",
           "system design basics"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_usd": {
+        "min": 70000,
+        "median": 95000,
+        "max": 120000
+      },
+      "salary_inr": {
+        "min": 5845000,
+        "median": 7932000,
+        "max": 10020000
       }
     },
     {
@@ -5176,7 +5735,7 @@
       "category": "Software Engineering",
       "location": "United States",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 110000,
       "salary_max": 170000,
       "salary_median": 140000,
@@ -5309,6 +5868,19 @@
           "GitHub Copilot / Cursor",
           "LLM API integration"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_usd": {
+        "min": 110000,
+        "median": 140000,
+        "max": 170000
+      },
+      "salary_inr": {
+        "min": 9185000,
+        "median": 11690000,
+        "max": 14195000
       }
     },
     {
@@ -5316,7 +5888,7 @@
       "category": "Software Engineering",
       "location": "United States",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 155000,
       "salary_max": 250000,
       "salary_median": 195000,
@@ -5450,6 +6022,19 @@
           "MCP integration",
           "Rust/Go adoption strategy"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_usd": {
+        "min": 155000,
+        "median": 195000,
+        "max": 250000
+      },
+      "salary_inr": {
+        "min": 12942000,
+        "median": 16282000,
+        "max": 20875000
       }
     },
     {
@@ -5457,7 +6042,7 @@
       "category": "Management",
       "location": "India",
       "experience_level": "Junior",
-      "experience_years": 1,
+      "experience_years": "0-2",
       "salary_min": 400000,
       "salary_max": 900000,
       "salary_median": 600000,
@@ -5536,6 +6121,19 @@
           "notion AI",
           "ChatGPT for project planning"
         ]
+      },
+      "experience_years_min": 0,
+      "experience_years_max": 2,
+      "experience_years_label": "0–2 years",
+      "salary_inr": {
+        "min": 400000,
+        "median": 600000,
+        "max": 900000
+      },
+      "salary_usd": {
+        "min": 4800,
+        "median": 7200,
+        "max": 10800
       }
     },
     {
@@ -5543,7 +6141,7 @@
       "category": "Management",
       "location": "India",
       "experience_level": "Mid",
-      "experience_years": 3,
+      "experience_years": "2-5",
       "salary_min": 900000,
       "salary_max": 2000000,
       "salary_median": 1400000,
@@ -5626,6 +6224,19 @@
           "generative AI for documentation",
           "PM AI copilots"
         ]
+      },
+      "experience_years_min": 2,
+      "experience_years_max": 5,
+      "experience_years_label": "2–5 years",
+      "salary_inr": {
+        "min": 900000,
+        "median": 1400000,
+        "max": 2000000
+      },
+      "salary_usd": {
+        "min": 10800,
+        "median": 16800,
+        "max": 24000
       }
     },
     {
@@ -5633,7 +6244,7 @@
       "category": "Management",
       "location": "India",
       "experience_level": "Senior",
-      "experience_years": 7,
+      "experience_years": "5+",
       "salary_min": 2000000,
       "salary_max": 4500000,
       "salary_median": 3000000,
@@ -5717,6 +6328,19 @@
           "automated risk detection",
           "LLM-generated meeting summaries"
         ]
+      },
+      "experience_years_min": 5,
+      "experience_years_max": 20,
+      "experience_years_label": "5+ years",
+      "salary_inr": {
+        "min": 2000000,
+        "median": 3000000,
+        "max": 4500000
+      },
+      "salary_usd": {
+        "min": 24000,
+        "median": 35900,
+        "max": 53900
       }
     }
   ]
