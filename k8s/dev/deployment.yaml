@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: jd-intelligence-engine
-          image: jd-intelligence:dev
+          image: 626635417729.dkr.ecr.ap-south-1.amazonaws.com/jd-intelligence:dev
           imagePullPolicy: Always
           ports:
             - containerPort: 8000
