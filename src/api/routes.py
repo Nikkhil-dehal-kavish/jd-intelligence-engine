@@ -1,9 +1,3 @@
-"""
-api/routes.py — optimized with parallel async calls
-POST /api/generate  → skills + salary (parallel)
-GET  /api/health
-GET  /api/roles
-"""
 
 from __future__ import annotations
 import time
