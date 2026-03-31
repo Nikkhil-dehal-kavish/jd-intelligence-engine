@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: jd-intelligence-engine
+  namespace: dev
+  labels:
+    app: jd-intelligence-engine
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: jd-intelligence-engine
+  template:
+    metadata:
+      labels:
+        app: jd-intelligence-engine
+    spec:
+      containers:
+        - name: jd-intelligence-engine
+          image: 626635417729.dkr.ecr.ap-south-1.amazonaws.com/jd-intelligence:dev
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8000
+          volumeMounts:
+            - name: config-volume
+              mountPath: /opt/Dev-server/env
+      volumes:
+        - name: config-volume
+          configMap:
+            name: jd-conf
