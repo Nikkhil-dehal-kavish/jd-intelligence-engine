@@ -12,7 +12,7 @@ from config        import OPENAI_API_KEY
 router = APIRouter(prefix="/api")
 
 
-@router.post("/generate")
+@router.post("/job-insights")
 async def generate(req: JDRequest) -> dict:
     t0       = time.perf_counter()
     warnings: list[str] = []
