@@ -21,12 +21,12 @@ except ImportError:
 
 from config import (
     OPENAI_API_KEY, LLM_MODEL, LLM_MAX_TOKENS,
-    LLM_TEMPERATURE, MIN_JD_WORDS, MIN_CONFIDENCE, MAX_LLM_RETRIES,
+    LLM_TEMPERATURE, MIN_JD_WORDS, MIN_CONFIDENCE,
+    MAX_LLM_RETRIES, sanitize_context,
 )
 from salary_engine import SalaryRange, fmt_salary
 
 
-# ── Result model ──────────────────────────────────────────────────────────────
 @dataclass
 class GeneratedJD:
     role:             str
@@ -45,7 +45,6 @@ class GeneratedJD:
     warnings:         list[str] = field(default_factory=list)
 
 
-# ── Helpers ───────────────────────────────────────────────────────────────────
 def _wc(jd: GeneratedJD) -> int:
     return len(" ".join([jd.summary, *jd.responsibilities, *jd.requirements, *jd.nice_to_have]).split())
 
@@ -75,7 +74,6 @@ def _years_str(level: str) -> str:
     return {"Junior": "0–2", "Mid": "2–5", "Senior": "5+"}.get(level, "2–5")
 
 
-# ── Prompt builder ────────────────────────────────────────────────────────────
 def _prompt(role: str, level: str, location: str, skills: dict,
             salary: SalaryRange, context: Optional[str], tone: str) -> str:
     ctx = f"\nRecruiter context: {context}" if context else ""
@@ -94,10 +92,9 @@ top demanded: {', '.join(s['skill'] for s in skills.get('top_demanded', [])[:8])
 Write a specific, technical JD. Match the {level} level. Use concrete action verbs.
 
 Return ONLY valid JSON (no extra keys, no markdown):
-{{"summary":"2-3 sentences","responsibilities":["6-8 bullets"],"requirements":["6-8 bullets"],"nice_to_have":["3-5 bullets"]}}"""
+{{"summary":"2-3 sentences","responsibilities":["6-8 bullets"],"requirements":["6-8 bullets"],"nice_to_have":["3-5 bullets"],"confidence_score":0.0}}"""
 
 
-# ── Fallback template ─────────────────────────────────────────────────────────
 def _fallback(role: str, level: str, location: str, skills: dict, salary: SalaryRange) -> GeneratedJD:
     core, tools, soft, emerging = (
         skills.get("core", [])[:8], skills.get("tools", [])[:6],
@@ -150,7 +147,6 @@ def _fallback(role: str, level: str, location: str, skills: dict, salary: Salary
     return jd
 
 
-# ── Public API ────────────────────────────────────────────────────────────────
 def generate_jd(
     role:     str,
     level:    str,
@@ -164,8 +160,10 @@ def generate_jd(
     if not (use_llm and OPENAI_API_KEY and _OPENAI):
         return _fallback(role, level, location, skills, salary)
 
+    # Sanitize context before injecting into prompt
+    safe_context = sanitize_context(context)
     warnings: list[str] = []
-    extra_ctx = context
+    extra_ctx = safe_context
 
     for attempt in range(1, MAX_LLM_RETRIES + 2):
         try:
@@ -183,8 +181,10 @@ def generate_jd(
                 if k not in data:
                     raise ValueError(f"Missing key: {k}")
 
-            raw_conf = float(data.get("confidence_score", 0))
-            confidence = raw_conf if raw_conf >= 0.60 else 0.82
+            # Use LLM's confidence as-is — no inflation
+            confidence = float(data.get("confidence_score", 0.75))
+            confidence = max(0.0, min(confidence, 1.0))  # clamp 0-1
+
             jd = GeneratedJD(
                 role=role, level=level, location=location,
                 summary=data["summary"],
@@ -203,7 +203,7 @@ def generate_jd(
                 return jd
 
             warnings.append(f"Attempt {attempt} issues: {'; '.join(issues)}")
-            extra_ctx = f"{context or ''} [Fix: {'; '.join(issues)}]"
+            extra_ctx = f"{safe_context or ''} [Fix: {'; '.join(issues)}]"
 
         except Exception as e:
             warnings.append(f"Attempt {attempt} error: {e}")

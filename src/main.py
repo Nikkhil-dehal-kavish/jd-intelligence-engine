@@ -8,9 +8,9 @@ import sys
 import time
 from pathlib import Path
 from contextlib import asynccontextmanager
+
 from dotenv import load_dotenv
 
-# ── Add src/ to path so all sibling modules resolve ──────────────────────────
 _SRC = Path(__file__).parent
 if str(_SRC) not in sys.path:
     sys.path.insert(0, str(_SRC))
@@ -24,7 +24,6 @@ from api.routes import router
 from data_loader import available_roles
 
 
-# ── Lifespan ──────────────────────────────────────────────────────────────────
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     roles = available_roles()
@@ -33,7 +32,6 @@ async def lifespan(app: FastAPI):
     print("[shutdown] bye")
 
 
-# ── App ───────────────────────────────────────────────────────────────────────
 app = FastAPI(
     title       = "JD Intelligence Engine",
     description = "AI-powered Job Description generator with market salary & skill insights.",
@@ -49,7 +47,6 @@ app.add_middleware(
 )
 
 
-# ── Request timing middleware ─────────────────────────────────────────────────
 @app.middleware("http")
 async def add_timing(request: Request, call_next):
     t0       = time.perf_counter()
@@ -59,11 +56,9 @@ async def add_timing(request: Request, call_next):
     return response
 
 
-# ── Global error handler ──────────────────────────────────────────────────────
 @app.exception_handler(Exception)
 async def global_error(request: Request, exc: Exception):
     return JSONResponse(status_code=500, content={"error": str(exc), "path": str(request.url)})
 
 
-# ── Mount router ──────────────────────────────────────────────────────────────
 app.include_router(router)

@@ -5,6 +5,7 @@ schemas.py — Pydantic v2 request / response models.
 from __future__ import annotations
 from pydantic import BaseModel, Field, field_validator
 from typing import Optional, Union
+from config import SUPPORTED_CURRENCIES
 
 
 class JDRequest(BaseModel):
@@ -41,10 +42,13 @@ class JDRequest(BaseModel):
 
     @field_validator("currency", mode="before")
     @classmethod
-    def default_currency(cls, v):
+    def validate_currency(cls, v):
         if v is None or str(v).strip() == "":
             return "INR"
-        return str(v).strip().upper()
+        cur = str(v).strip().upper()
+        if cur not in SUPPORTED_CURRENCIES:
+            raise ValueError(f"Unsupported currency '{cur}'. Supported: {SUPPORTED_CURRENCIES}")
+        return cur
 
 
 class HealthResponse(BaseModel):

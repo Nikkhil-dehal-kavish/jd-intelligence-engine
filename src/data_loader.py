@@ -7,7 +7,6 @@ from __future__ import annotations
 import json
 from functools import lru_cache
 from typing import Optional
-
 from config import SKILLS_DATA_PATH
 
 
@@ -19,7 +18,7 @@ def _profiles() -> list[dict]:
 
 @lru_cache(maxsize=1)
 def _index() -> dict[tuple, dict]:
-    """(role, level, location) → profile  — all lowercased keys."""
+    """(role, level, location) → profile — all lowercased keys."""
     return {
         (p["role"].lower(), p["experience_level"].lower(), p["location"].lower()): p
         for p in _profiles()
